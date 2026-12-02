@@ -5,4 +5,23 @@ app/__pycache__/
 
 # Variables de entorno y secretos
 .env
+<<<<<<< Updated upstream
 app/.env
+=======
+.env.test
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+
+app/.env
+
+
+# IDE / sistema
+.vscode/
+.idea/
+Thumbs.db
+
+>>>>>>> Stashed changes
